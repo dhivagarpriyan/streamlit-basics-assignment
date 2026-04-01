@@ -1,1 +1,1 @@
-# streamlit-basics-assignment
+# This Streamlit app displays a simple sales dataset and allows filtering by category using a sidebar dropdown with a dynamic line chart.
